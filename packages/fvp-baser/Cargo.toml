@@ -18,10 +18,6 @@ required-features = ["v8-r"]
 name = "mpu-read-only-works"
 required-features = ["v8-r"]
 
-[[example]]
-name = "mpu-stack-overflow-protection"
-required-features = ["v8-r"]
-
 [dev-dependencies]
 aarch64-cpu.path = "../aarch64-cpu"
 aarch64-cpu.features = ["critical-section-single-core"]
