@@ -25,6 +25,17 @@ This folder contains example programs for the Armv8-R AArch64 architecture.
 $ cargo install defmt-print --version 1.0.0 --locked
 ```
 
+* (Optional) A C compiler, like `aarch64-unknown-elf-gcc` to compile the C version of the Adler32
+  code for the `neon-demo` program. Pass `--feature neon-c` and set the `CC_aarch64v8r_unknown_none`
+  environment variable so [`cc`](https://crates.io/crates/cc) can find it.
+
+  ``` bash
+  # If you use GCC
+  export CC_aarch64v8r_unknown_none=aarch64-unknown-elf-gcc
+  # If you have Arm Toolchain for Embedded
+  export CC_aarch64v8r_unknown_none=/opt/arm/developmentstudio-2026.1/sw/atfe-pro22.1.0/bin/clang
+  ```
+
 ## Running the examples
 
 All commands in this section are meant to be executed using this directory as the working directory.
@@ -110,6 +121,13 @@ tick(2) at 120937767608
 tick(3) at 180937803240
 (.. continues ..)
 ```
+
+## `neon-demo`
+
+Runs some Adler-32 benchmarks, with and without NEON intrinsics.
+
+Set the `neon-c` feature to enable compilation of the C version as well, for comparison. See notes
+above about the additional environment variables required when this feature is enabled.
 
 ## License
 
