@@ -2,7 +2,7 @@ alias t := test
 
 target := 'aarch64-unknown-none'
 # pinned nightly version for testing
-nightly := 'nightly-2026-03-09'
+nightly := 'nightly-2026-11-24'
 
 build:
   cargo build --target {{target}} --workspace

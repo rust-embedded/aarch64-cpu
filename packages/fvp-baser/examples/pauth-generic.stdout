@@ -1,0 +1,11 @@
+PAC is 0x000000002506e0cc
+[EL2] PAC: 0x2506e0cc
+PAC is 0x000000000b7c2375
+[EL2] PAC: 0xb7c2375
+dropped to EL1
+PAC is 0x000000000b7c2375
+[EL1] PAC: 0xb7c2375
+PAC is 0x00000000cc66bbc9
+Err(DataCorruptionError { expected: 192684917, got: 3429284809 })
+
+Info: /OSCI/SystemC: Simulation stopped by user.

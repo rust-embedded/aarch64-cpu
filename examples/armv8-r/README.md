@@ -12,7 +12,7 @@ This folder contains example programs for the Armv8-R AArch64 architecture.
 
 * A Rust toolchain that supports the `aarch64v8r-unknown-none` compilation target.
 
-  At the time of writing that target is not yet available on stable so `nightly-2026-02-13` is
+  At the time of writing that target is not yet available on stable so `nightly-2026-11-24` is
   specified in `rust-toolchain.toml`. Cargo has been configured to build `libcore` from source,
   because this is a Tier 3 target and so not available through `rustup`.
 
