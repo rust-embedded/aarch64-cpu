@@ -14,5 +14,12 @@ fn main() -> Result<(), Box<dyn Error>> {
     // linker script provided by defmt
     println!("cargo:rustc-link-arg=-Tdefmt.x");
 
+    #[cfg(feature = "neon-c")]
+    cc::Build::new()
+        .file("src/adler.c")
+        .target("aarch64v8r-unknown-none")
+        .flag("-ffreestanding")
+        .compile("adler");
+
     Ok(())
 }

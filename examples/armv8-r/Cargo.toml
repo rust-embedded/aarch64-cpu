@@ -1,25 +1,37 @@
 [package]
-edition = "2024"
 name = "armv8-r"
+edition = "2024"
 # these examples should not be published to crates.io
 publish = false
 default-run = "hello"
 
+[features]
+neon-c = ["dep:cc"]
+
 [dependencies]
+aarch64-cpu = {
+  path = "../../packages/aarch64-cpu",
+  features = [
+    "critical-section-single-core",
+  ]
+}
 aarch64-pmsa-rt = { path = "../../packages/aarch64-pmsa-rt" }
 arm-fvp-base-pac = { version = "0.4", features = ["base-r"] }
 arm-generic-timer = "0.3"
 arm-gic = "0.10"
-aarch64-cpu = { path = "../../packages/aarch64-cpu", features = [
-    "critical-section-single-core",
-] }
 critical-section = "1.2.0"
 defmt = "1.0.1"
-semihosting = { version = "0.1.24", default-features = false, features = [
+semihosting = {
+  version = "0.1.24",
+  default-features = false,
+  features = [
     "panic-handler",
     "stdio",
-] }
+  ]
+}
 tock-registers = { version = "0.12.0", default-features = false }
 
-[workspace]
+[build-dependencies]
+cc = { version = "1", optional = true }
 
+[workspace]
