@@ -1,0 +1,15 @@
+[package]
+name = "examples"
+edition = "2024"
+
+[dependencies]
+aarch64-cpu = {
+  path = "../../packages/aarch64-cpu",
+  features = [
+    "critical-section-single-core",
+  ]
+}
+aarch64-pmsa-rt = { path = "../../packages/aarch64-pmsa-rt" }
+semihosting = { version = "=0.1.26", features = ["panic-handler", "stdio"] }
+
+[workspace]

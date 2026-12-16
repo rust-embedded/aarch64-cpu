@@ -1,0 +1,7 @@
+[EL2] PAC is Zero
+[EL2] PAC is Non-Zero
+[EL1] PAC is Non-Zero
+reached SYNC exception, as expected
+Exception state looks good! Exiting...
+
+Info: /OSCI/SystemC: Simulation stopped by user.

@@ -1,0 +1,5 @@
+[EL2] data=43
+dropped to EL1
+[EL1] data=25
+
+Info: /OSCI/SystemC: Simulation stopped by user.
