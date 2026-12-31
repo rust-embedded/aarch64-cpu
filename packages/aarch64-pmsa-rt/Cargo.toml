@@ -14,4 +14,4 @@ doctest = false
 test = false
 
 [dependencies]
-aarch64-cpu = { path = "../aarch64-cpu", version = "12.0.0" }
+aarch64-cpu = { path = "../aarch64-cpu", version = "12.0.1" }

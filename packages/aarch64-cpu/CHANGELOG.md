@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [12.0.1](https://github.com/rust-embedded/aarch64-cpu/compare/aarch64-cpu-v12.0.0...aarch64-cpu-v12.0.1) - 2026-12-31
+
+### Other
+
+- remove options(nomem) from DAIFSet and DAIFClr writes
+
 ## [12.0.0](https://github.com/rust-embedded/aarch64-cpu/compare/aarch64-cpu-v11.2.0...aarch64-cpu-v12.0.0) - 2026-11-14
 
 ### Breaking!
